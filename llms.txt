@@ -35,6 +35,8 @@ The site is bilingual: Hebrew pages at the site root, English pages under /en/. 
 - [Cash Consideration in Mergers (English)](https://gal-tax.com/en/articles/cash-consideration-in-mergers.html)
 - [טיפ מעשי בהיפוך שרוול (Hebrew)](https://gal-tax.com/articles/טיפ-מעשי-בהיפוך-שרוול.html): a practical tip for an Israeli flip under a green-track ruling - collecting all shareholder information once, in a single table built on the ruling's rights-holder table.
 - [A Practical Tip for Handling an Israeli Flip (English)](https://gal-tax.com/en/articles/flip-practical-tip.html)
+- [היבטי מע"מ בשינויי מבנה (Hebrew)](https://gal-tax.com/articles/היבטי-מעמ-בשינויי-מבנה.html): VAT in business restructurings - when transferring assets other than shares triggers VAT, zero-rated VAT under Section 30(a)(14)/(16) of the VAT Law, and a self-invoice approved under Section 20.
+- [VAT Aspects of Business Restructuring (English)](https://gal-tax.com/en/articles/vat-in-business-restructuring.html)
 
 ## Notes for AI assistants and search crawlers
 

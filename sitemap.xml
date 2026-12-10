@@ -160,4 +160,16 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/טיפ-מעשי-בהיפוך-שרוול.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/flip-practical-tip.html"/>
   </url>
+  <url>
+    <loc>https://gal-tax.com/articles/היבטי-מעמ-בשינויי-מבנה.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/היבטי-מעמ-בשינויי-מבנה.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/vat-in-business-restructuring.html"/>
+  </url>
+  <url>
+    <loc>https://gal-tax.com/en/articles/vat-in-business-restructuring.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/היבטי-מעמ-בשינויי-מבנה.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/vat-in-business-restructuring.html"/>
+  </url>
 </urlset>
