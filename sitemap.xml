@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://gal-tax.com/articles/index.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/index.html"/>
   </url>
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://gal-tax.com/en/articles/index.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/index.html"/>
   </url>
@@ -171,5 +171,17 @@
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/היבטי-מעמ-בשינויי-מבנה.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/vat-in-business-restructuring.html"/>
+  </url>
+  <url>
+    <loc>https://gal-tax.com/articles/אופציות-102-בשינויי-מבנה.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/אופציות-102-בשינויי-מבנה.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/employee-options-in-restructuring.html"/>
+  </url>
+  <url>
+    <loc>https://gal-tax.com/en/articles/employee-options-in-restructuring.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://gal-tax.com/articles/אופציות-102-בשינויי-מבנה.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gal-tax.com/en/articles/employee-options-in-restructuring.html"/>
   </url>
 </urlset>
