@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6G302K9SSL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6G302K9SSL');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>מחשבון הקצאת מניות בהעברת נכס לחברה (סעיפים 104א ו-104ב) | ליאור גל</title>
+<meta name="description" content="כמה מניות צריך להקצות כשבעלי מניות מעבירים נכס לחברה קיימת לפי סעיפים 104א ו-104ב לפקודה. מחשבון עם הצגת הדרך.">
+<link rel="canonical" href="https://gal-tax.com/share-calculator.html">
+<link rel="alternate" hreflang="he" href="https://gal-tax.com/share-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://gal-tax.com/share-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="מחשבון הקצאת מניות בהעברת נכס לחברה (סעיפים 104א ו-104ב) | ליאור גל">
+<meta property="og:description" content="כמה מניות צריך להקצות כשבעלי מניות מעבירים נכס לחברה קיימת לפי סעיפים 104א ו-104ב לפקודה. מחשבון עם הצגת הדרך.">
+<meta property="og:image" content="https://gal-tax.com/assets/lior-gal.jpg">
+<meta property="og:url" content="https://gal-tax.com/share-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="מחשבון הקצאת מניות בהעברת נכס לחברה (סעיפים 104א ו-104ב) | ליאור גל">
+<meta name="twitter:description" content="כמה מניות צריך להקצות כשבעלי מניות מעבירים נכס לחברה קיימת לפי סעיפים 104א ו-104ב לפקודה. מחשבון עם הצגת הדרך.">
+<meta name="twitter:image" content="https://gal-tax.com/assets/lior-gal.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "ליאור גל - ייעוץ מס",
+  "image": "https://gal-tax.com/assets/lior-gal.jpg",
+  "url": "https://gal-tax.com/share-calculator.html",
+  "email": "lior@gal-tax.com",
+  "telephone": "+972524779901",
+  "areaServed": "IL",
+  "sameAs": ["https://www.linkedin.com/in/lior-gal-959a516a"],
+  "founder": {
+    "@type": "Person",
+    "name": "Lior Gal",
+    "jobTitle": "CPA & Attorney"
+  }
+}
+</script>
+<style>
+.calc{max-width:920px}
+.calc h1{font-size:clamp(28px,3.4vw,40px)}
+.calc-grid{display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;min-width:0}
+.panel h2{font-size:19px;margin-bottom:18px}
+.f{margin-bottom:16px}
+.f label{display:block;font-size:14.5px;font-weight:600;margin-bottom:6px}
+.calc input{width:100%;font:inherit;color:var(--ink);background:var(--white);border:1px solid var(--gray-soft);border-radius:10px;padding:10px 12px;direction:ltr;text-align:right}
+.calc input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.calc input[aria-invalid=true]{border-color:#B3261E}
+.h-row{display:grid;grid-template-columns:1fr 84px 34px;gap:8px;align-items:center;margin-bottom:8px;font-size:15px}
+.h-row button{border:0;background:none;color:var(--gray);font:inherit;font-size:20px;cursor:pointer;height:40px}
+.link-btn{border:0;background:none;padding:6px 0;color:var(--blue);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.err{color:#B3261E;font-size:14.5px;margin:10px 0 0;min-height:1.5em}
+.big{font-size:clamp(44px,7vw,64px);font-weight:700;letter-spacing:-.02em;line-height:1.05;color:var(--blue)}
+.big-l{color:var(--gray);margin:4px 0 22px}
+.bar{display:flex;height:16px;border-radius:5px;overflow:hidden;background:var(--line)}
+.bar i{display:block;background:var(--blue);margin-inline-start:2px}
+.bar b{display:block;background:var(--gray-soft)}
+.bar-l{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--gray);margin:7px 0 24px}
+.calc table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.calc th,.calc td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:start}
+.calc th{font-size:13px;color:var(--gray);font-weight:600}
+.calc td.n{font-weight:700;color:var(--blue)}
+.calc tr:last-child td{border-bottom:0;font-weight:600}
+.steps{margin:0;padding-inline-start:22px}
+.steps li{margin-bottom:10px}
+.steps bdi{font-size:.94em}
+.note{font-size:14.5px;color:var(--gray);margin:14px 0 0}
+#out[hidden]{display:none}
+@media (max-width:860px){.calc-grid{grid-template-columns:1fr}.panel{padding:22px 18px}.steps bdi{font-size:14px}.calc th,.calc td{padding:9px 3px;font-size:14px}.calc th{font-size:12px}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo-link"><img src="assets/logo-transparent.png" alt="ליאור גל ייעוץ מס"></a>
+    <button class="menu-toggle" aria-label="פתיחת תפריט" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav">
+      <a href="index.html">בית</a>
+      <a href="services.html">שירותים</a>
+      <a href="about.html">אודות</a>
+      <a href="articles/index.html">תובנות</a>
+      <a href="contact.html" class="nav-cta">צור קשר</a>
+      
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner" style="padding-bottom:32px;">
+  <div class="wrap calc">
+    <h1>כמה מניות להקצות בהעברת נכס לחברה?</h1>
+    <p class="lede">חישוב ההקצאה כשבעלי מניות מעבירים נכס לחברה קיימת, לפי סעיפים <span style="white-space:nowrap">104א(א)(3)</span> ו<span style="white-space:nowrap">-104ב(א)(3)</span> לפקודת מס הכנסה.</p>
+  </div>
+</section>
+
+<section style="padding:0 0 64px;">
+  <div class="wrap calc">
+    <div class="calc-grid">
+      <form class="panel" id="f" novalidate>
+        <h2>נתונים</h2>
+        <div class="f"><label for="v">שווי החברה לפני ההעברה (ש״ח)</label><input id="v" inputmode="decimal" autocomplete="off" value="10,000,000"></div>
+        <div class="f"><label for="n">מספר המניות הקיימות</label><input id="n" inputmode="numeric" autocomplete="off" value="100"></div>
+        <div class="f"><label for="a">שווי הנכס המועבר (ש״ח)</label><input id="a" inputmode="decimal" autocomplete="off" value="6,000,000"></div>
+        <div class="f" style="margin-bottom:0" role="group" aria-labelledby="hl">
+          <label id="hl">שיעורי החזקה, בחברה ובנכס (%)</label>
+          <div id="hs"></div>
+          <button type="button" class="link-btn" id="add">הוספת בעל מניות</button>
+        </div>
+        <p class="err" id="e" role="status"></p>
+      </form>
+      <div class="panel" id="out">
+        <div class="big" id="x"></div>
+        <p class="big-l">מניות חדשות להקצאה</p>
+        <div class="bar" aria-hidden="true"><b id="b1"></b><i id="b2"></i></div>
+        <div class="bar-l"><span id="l1"></span><span id="l2"></span></div>
+        <table>
+          <thead><tr><th scope="col">בעל מניות</th><th scope="col">לפני</th><th scope="col">הקצאה</th><th scope="col">אחרי</th><th scope="col">שיעור</th></tr></thead>
+          <tbody id="tb"></tbody>
+        </table>
+        <p class="note" id="fr"></p>
+        <h2 style="margin:26px 0 14px;">דרך החישוב</h2>
+        <ol class="steps" id="st"></ol>
+        <button type="button" class="btn btn-solid" id="cp" style="margin-top:14px;">העתקת החישוב</button>
+        <p class="note" id="cs" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" style="padding:56px 0;">
+  <div class="wrap calc">
+    <div class="divider" style="margin-bottom:20px;"><span>הנחות החישוב</span></div>
+    <ul style="margin:0;padding-inline-start:20px;color:var(--gray)">
+      <li>בעלי המניות מחזיקים בנכס ובחברה באותם שיעורים.</li>
+      <li>לחברה סוג מניות אחד, ללא אופציות או ניירות המירים.</li>
+      <li>שווי החברה הוא שווי השוק שלה לפני ההעברה, ושווי הנכס הוא נטו, בניכוי התחייבויות שמועברות איתו.</li>
+      <li>המחשבון בודק רק את יחס ההקצאה, ולא את יתר תנאי הסעיף.</li>
+    </ul>
+    <p style="margin:28px 0 0;">לשאלות: <a href="mailto:lior@gal-tax.com" style="color:var(--blue)">lior@gal-tax.com</a> &nbsp;·&nbsp; <a href="https://wa.me/972524779901" style="color:var(--blue);white-space:nowrap">052-477-9901</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="wordmark">ליאור גל</p>
+        <p class="tagline">ייעוץ מס</p>
+        <p style="max-width:34ch;">ייעוץ מס ישראלי ובינלאומי, עסקאות ושינויי מבנה עסקיים.</p>
+      </div>
+      <div>
+        <h4>ניווט</h4>
+        <a href="index.html">בית</a>
+        <a href="services.html">שירותים</a>
+        <a href="about.html">אודות</a>
+        <a href="articles/index.html">תובנות</a>
+        <a href="contact.html">צור קשר</a>
+      </div>
+      <div>
+        <h4>יצירת קשר</h4>
+        <a href="mailto:lior@gal-tax.com">lior@gal-tax.com</a>
+        <a href="https://wa.me/972524779901">052&nbsp;477&nbsp;9901</a>
+        <a href="https://www.linkedin.com/in/lior-gal-959a516a" target="_blank" rel="noopener"><img src="assets/linkedin-icon.svg" alt="" style="height:14px;width:14px;vertical-align:middle;margin-inline-end:6px;">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> ליאור גל ייעוץ מס. כל הזכויות שמורות.</span>
+      <span>אתר זה אינו מהווה ייעוץ משפטי או מיסויי.</span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},L='אבגדהו',hold=[60,40],text='';
+function num(s){s=String(s).replace(/[,\s₪%]/g,'');return /^\d*\.?\d+$|^\d+\.$/.test(s)?parseFloat(s):NaN}
+function fm(x,d){return x.toLocaleString('en-US',{maximumFractionDigits:d===undefined?2:d})}
+function lbl(i){return 'בעל מניות '+L[i]+'׳'}
+function rows(){
+  $('hs').innerHTML=hold.map(function(p,i){return '<div class="h-row"><span>'+lbl(i)+'</span><input data-i="'+i+'" inputmode="decimal" autocomplete="off" aria-label="שיעור ההחזקה של '+lbl(i)+' באחוזים" value="'+p+'">'+(hold.length>1?'<button type="button" data-r="'+i+'" aria-label="הסרת '+lbl(i)+'">×</button>':'<span></span>')+'</div>'}).join('');
+  $('add').hidden=hold.length>=L.length;
+}
+function calc(){
+  var err='',vals={};
+  [['v','שווי החברה'],['n','מספר המניות'],['a','שווי הנכס']].forEach(function(k){
+    var z=num($(k[0]).value),bad=!(z>0)||(k[0]==='n'&&z%1!==0);vals[k[0]]=z;
+    $(k[0]).setAttribute('aria-invalid',bad);
+    if(bad&&!err)err=k[1]+(k[0]==='n'?' צריך להיות מספר שלם גדול מאפס.':' צריך להיות מספר גדול מאפס.');
+  });
+  var p=hold.map(num),sum=p.reduce(function(s,q){return s+q},0);
+  document.querySelectorAll('#hs input').forEach(function(el,i){el.setAttribute('aria-invalid',!(p[i]>0))});
+  if(!err&&p.some(function(q){return !(q>0)}))err='לכל בעל מניות צריך שיעור החזקה גדול מאפס.';
+  if(!err&&Math.abs(sum-100)>0.011)err='סך שיעורי ההחזקה צריך להיות 100%. כרגע הוא '+fm(sum)+'%.';
+  $('e').textContent=err;$('out').hidden=!!err;$('cs').textContent='';if(err)return;
+  var V=vals.v,N=vals.n,A=vals.a,X=N*A/V,T=N+X,share=A/(V+A)*100,pps=V/N;
+  $('x').textContent=fm(X);
+  $('b1').style.width=N/T*100+'%';$('b2').style.width=X/T*100+'%';
+  $('l1').textContent='קיימות: '+fm(N);$('l2').textContent='חדשות: '+fm(X)+' ('+fm(share)+'%)';
+  $('tb').innerHTML=p.map(function(q,i){return '<tr><td>'+L[i]+'׳</td><td>'+fm(N*q/100)+'</td><td class="n">'+fm(X*q/100)+'</td><td>'+fm(T*q/100)+'</td><td>'+fm(q)+'%</td></tr>'}).join('')+'<tr><td>סה״כ</td><td>'+fm(N)+'</td><td class="n">'+fm(X)+'</td><td>'+fm(T)+'</td><td>100%</td></tr>';
+  var frac=p.some(function(q){var s=X*q/100;return Math.abs(s-Math.round(s))>1e-6});
+  $('fr').textContent=frac?'התקבל מספר מניות לא שלם. יש לבחון עיגול או פיצול של המניות לפני ההקצאה.':'';
+  var S=[
+   ['שווי החברה אחרי ההעברה',fm(V)+' + '+fm(A)+' = '+fm(V+A)],
+   ['חלקו של הנכס בשווי החברה',fm(A)+' / '+fm(V+A)+' = '+fm(share)+'%'],
+   ['שווי מניה לפני ההעברה',fm(V)+' / '+fm(N)+' = '+fm(pps,4)],
+   ['מניות להקצאה',fm(A)+' / '+fm(pps,4)+' = '+fm(X)],
+   ['בדיקה: חלקן של המניות החדשות',fm(X)+' / '+fm(T)+' = '+fm(X/T*100)+'%']];
+  $('st').innerHTML=S.map(function(s){return '<li>'+s[0]+':<br><bdi dir="ltr">'+s[1]+'</bdi></li>'}).join('');
+  text='חישוב הקצאת מניות לפי סעיף '+(hold.length>1?'104ב(א)(3)':'104א(א)(3)')+' לפקודת מס הכנסה\n\n'+S.map(function(s,i){return (i+1)+'. '+s[0]+': \u2066'+s[1]+'\u2069'}).join('\n')+'\n\n'+p.map(function(q,i){return lbl(i)+' ('+fm(q)+'%): '+fm(X*q/100)+' מניות חדשות, '+fm(T*q/100)+' בסך הכול'}).join('\n')+(frac?'\n\n'+$('fr').textContent:'')+'\n\nההנחות: שיעורי החזקה זהים בנכס ובחברה, סוג מניות אחד, ללא ניירות המירים.\nhttps://gal-tax.com/share-calculator.html';
+}
+['v','n','a'].forEach(function(k){$(k).addEventListener('input',calc);$(k).addEventListener('blur',function(){var z=num(this.value);if(z>0)this.value=fm(z)})});
+$('hs').addEventListener('input',function(e){hold[+e.target.dataset.i]=e.target.value;calc()});
+$('hs').addEventListener('click',function(e){var r=e.target.dataset.r;if(r!==undefined){hold.splice(+r,1);rows();calc();$('add').focus()}});
+$('add').addEventListener('click',function(){hold.push('');rows();calc();var q=document.querySelectorAll('#hs input');q[q.length-1].focus()});
+$('f').addEventListener('submit',function(e){e.preventDefault()});
+$('cp').addEventListener('click',function(){
+  function ok(){$('cs').textContent='החישוב הועתק.';if(window.gtag)gtag('event','calculator_copy')}
+  function old(){var a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();var y=false;try{y=document.execCommand('copy')}catch(_){}a.remove();y?ok():$('cs').textContent='ההעתקה לא הצליחה. אפשר לסמן את החישוב ולהעתיק ידנית.'}
+  navigator.clipboard?navigator.clipboard.writeText(text).then(ok,old):old();
+});
+rows();calc();
+})();
+</script>
+<script src="assets/main.js"></script>
+</body>
+</html>

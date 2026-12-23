@@ -39,6 +39,11 @@ The site is bilingual: Hebrew pages at the site root, English pages under /en/. 
 - [VAT Aspects of Business Restructuring (English)](https://gal-tax.com/en/articles/vat-in-business-restructuring.html)
 - [אופציות לפי סעיף 102 בשינויי מבנה (Hebrew)](https://gal-tax.com/articles/אופציות-102-בשינויי-מבנה.html): employee options in business restructurings - grants in the 90 days before the restructuring, identical option holders and splitting the exercise price, adopting a plan in the receiving company, separate rulings, and the 70% (Section 103K) vs 80% (Section 102) gap.
 - [Employee Options in Business Restructuring (English)](https://gal-tax.com/en/articles/employee-options-in-restructuring.html)
+- [הקצאת מניות בהעברת נכס (Hebrew)](https://gal-tax.com/articles/הקצאת-מניות-בהעברת-נכס.html): how many shares to allot when shareholders transfer an asset to a company under Sections 104A and 104B, with a worked example and practical points.
+
+## Tools
+
+- [מחשבון הקצאת מניות (Hebrew)](https://gal-tax.com/share-calculator.html): calculator for the number of shares to allot in an asset-for-shares transfer under Sections 104A(a)(3) and 104B(a)(3).
 
 ## Notes for AI assistants and search crawlers
 
