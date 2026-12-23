@@ -58,6 +58,9 @@
   .press-card .press-date { font-size: 13px; color: var(--gray); margin: 0 0 12px; }
   .press-card .press-title { font-size: 15px; line-height: 1.45; color: var(--ink); margin: 0; }
   .articles-section { padding-top: 24px; }
+  .tool-row { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; background: var(--blue-tint); border-radius: var(--radius); padding: 22px 28px; margin-bottom: 56px; }
+  .tool-row h3 { font-size: 19px; margin-bottom: 4px; }
+  .tool-row p { color: var(--gray); font-size: 15.5px; margin: 0; }
   @media (max-width: 960px) { .press-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 520px) { .press-grid { grid-template-columns: 1fr; } .press-card { padding: 18px 18px 16px; } }
 </style>
@@ -134,6 +137,15 @@
 
 <section class="articles-section">
   <div class="wrap">
+    <div class="divider" style="margin-bottom:22px;"><span>כלים</span></div>
+    <div class="tool-row">
+      <div>
+        <h3>מחשבון הקצאת מניות</h3>
+        <p>כמה מניות להקצות בהעברת נכס לחברה לפי סעיפים 104א ו-104ב.</p>
+      </div>
+      <a href="../share-calculator.html" class="btn btn-solid">למחשבון</a>
+    </div>
+
     <div class="divider"><span>מאמרים ותובנות</span></div>
 
     <!--
@@ -153,6 +165,11 @@
       ARTICLES-LIST-END
     -->
     <div id="article-list">
+      <a class="card" href="הקצאת-מניות-בהעברת-נכס.html" style="display:block; margin-bottom:24px;">
+        <p class="eyebrow" style="margin-bottom:8px;">דצמבר 2026</p>
+        <h3>כמה מניות צריך להקצות כשמעבירים נכס לחברה?</h3>
+        <p>שאלה שעולה הרבה, גם אצל מומחי מס. דוגמה במספרים, מחשבון שעושה את החישוב ושלושה דגשים: הקצאה שרירותית, נכס בודד לחברה חדשה והערכת שווי.</p>
+      </a>
       <a class="card" href="אופציות-102-בשינויי-מבנה.html" style="display:block; margin-bottom:24px;">
         <p class="eyebrow" style="margin-bottom:8px;">דצמבר 2026</p>
         <h3>שינוי מבנה? אל תשכחו את האופציות של העובדים</h3>
